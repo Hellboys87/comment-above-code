@@ -8,7 +8,7 @@ An entry for the make.fun bounty "The Comment Above the Code": one funny, painfu
 
 The entry line:
 
-> // Do not refactor this. I don't know why it works, nobody does, and the last person who tried is no longer with the company.
+> // Do not refactor this. Nobody knows why it works, and the last person who tried is no longer with the company.
 
 It is the voice of a developer warning the next person not to touch the code — because nobody alive understands it anymore, and the last person who tried paid for it.
 
